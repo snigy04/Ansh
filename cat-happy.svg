@@ -1,0 +1,66 @@
+<!-- Happy Cat SVG - orange tabby kitten with big eyes -->
+<svg id="cat-happy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 200" width="160" height="200">
+  <!-- Body -->
+  <ellipse cx="80" cy="155" rx="48" ry="42" fill="#e8a055"/>
+  <!-- Fur stripes on body -->
+  <path d="M60 130 Q65 145 62 165" stroke="#c47a2a" stroke-width="1.5" fill="none" opacity="0.6"/>
+  <path d="M80 128 Q82 148 80 168" stroke="#c47a2a" stroke-width="1.5" fill="none" opacity="0.6"/>
+  <path d="M100 130 Q95 145 98 165" stroke="#c47a2a" stroke-width="1.5" fill="none" opacity="0.6"/>
+  <!-- Belly -->
+  <ellipse cx="80" cy="158" rx="28" ry="28" fill="#f5c98a" opacity="0.7"/>
+  <!-- Tail -->
+  <path d="M128 170 Q155 155 148 135 Q142 118 130 128" stroke="#e8a055" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <path d="M128 170 Q155 155 148 135 Q142 118 130 128" stroke="#c47a2a" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.5"/>
+  <!-- Head -->
+  <ellipse cx="80" cy="90" rx="46" ry="44" fill="#e8a055"/>
+  <!-- Ears -->
+  <polygon points="38,58 28,22 58,48" fill="#e8a055"/>
+  <polygon points="42,56 34,28 56,46" fill="#f0a0a0" opacity="0.8"/>
+  <polygon points="122,58 132,22 102,48" fill="#e8a055"/>
+  <polygon points="118,56 126,28 104,46" fill="#f0a0a0" opacity="0.8"/>
+  <!-- Ear fur lines -->
+  <path d="M36 52 Q38 38 50 44" stroke="#c47a2a" stroke-width="1" fill="none" opacity="0.5"/>
+  <path d="M124 52 Q122 38 110 44" stroke="#c47a2a" stroke-width="1" fill="none" opacity="0.5"/>
+  <!-- Forehead stripes -->
+  <path d="M68 58 Q72 50 76 58" stroke="#c47a2a" stroke-width="1.5" fill="none" opacity="0.7"/>
+  <path d="M80 55 Q80 47 80 55" stroke="#c47a2a" stroke-width="1.5" fill="none" opacity="0.7"/>
+  <path d="M84 58 Q88 50 92 58" stroke="#c47a2a" stroke-width="1.5" fill="none" opacity="0.7"/>
+  <!-- Eyes -->
+  <ellipse cx="62" cy="88" rx="14" ry="16" fill="#1a1a1a"/>
+  <ellipse cx="98" cy="88" rx="14" ry="16" fill="#1a1a1a"/>
+  <!-- Iris -->
+  <ellipse cx="62" cy="88" rx="10" ry="13" fill="#4a7c3f"/>
+  <ellipse cx="98" cy="88" rx="10" ry="13" fill="#4a7c3f"/>
+  <!-- Pupil -->
+  <ellipse cx="62" cy="89" rx="5" ry="11" fill="#111"/>
+  <ellipse cx="98" cy="89" rx="5" ry="11" fill="#111"/>
+  <!-- Eye shine -->
+  <circle cx="66" cy="83" r="3.5" fill="white" opacity="0.9"/>
+  <circle cx="102" cy="83" r="3.5" fill="white" opacity="0.9"/>
+  <circle cx="58" cy="92" r="1.5" fill="white" opacity="0.5"/>
+  <circle cx="94" cy="92" r="1.5" fill="white" opacity="0.5"/>
+  <!-- Blush -->
+  <ellipse cx="44" cy="100" rx="10" ry="6" fill="#f4a0a0" opacity="0.45"/>
+  <ellipse cx="116" cy="100" rx="10" ry="6" fill="#f4a0a0" opacity="0.45"/>
+  <!-- Nose -->
+  <path d="M76 104 Q80 108 84 104 Q80 100 76 104Z" fill="#e07070"/>
+  <!-- Mouth -->
+  <path d="M80 108 Q74 114 70 112" stroke="#c47a2a" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <path d="M80 108 Q86 114 90 112" stroke="#c47a2a" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <!-- Whiskers -->
+  <line x1="30" y1="100" x2="68" y2="104" stroke="#888" stroke-width="1" opacity="0.7"/>
+  <line x1="28" y1="106" x2="68" y2="106" stroke="#888" stroke-width="1" opacity="0.7"/>
+  <line x1="30" y1="112" x2="68" y2="108" stroke="#888" stroke-width="1" opacity="0.7"/>
+  <line x1="130" y1="100" x2="92" y2="104" stroke="#888" stroke-width="1" opacity="0.7"/>
+  <line x1="132" y1="106" x2="92" y2="106" stroke="#888" stroke-width="1" opacity="0.7"/>
+  <line x1="130" y1="112" x2="92" y2="108" stroke="#888" stroke-width="1" opacity="0.7"/>
+  <!-- Paws -->
+  <ellipse cx="55" cy="192" rx="18" ry="10" fill="#e8a055"/>
+  <ellipse cx="105" cy="192" rx="18" ry="10" fill="#e8a055"/>
+  <ellipse cx="48" cy="193" rx="6" ry="5" fill="#f5c98a"/>
+  <ellipse cx="58" cy="195" rx="6" ry="5" fill="#f5c98a"/>
+  <ellipse cx="68" cy="193" rx="6" ry="5" fill="#f5c98a"/>
+  <ellipse cx="98" cy="193" rx="6" ry="5" fill="#f5c98a"/>
+  <ellipse cx="108" cy="195" rx="6" ry="5" fill="#f5c98a"/>
+  <ellipse cx="118" cy="193" rx="6" ry="5" fill="#f5c98a"/>
+</svg>

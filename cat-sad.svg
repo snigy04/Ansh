@@ -1,0 +1,71 @@
+<svg id="cat-sad" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 220" width="160" height="220">
+  <!-- Party hat -->
+  <polygon points="80,5 55,62 105,62" fill="#5b9bd5"/>
+  <polygon points="80,5 55,62 105,62" fill="url(#hatStripe)" opacity="0.4"/>
+  <defs>
+    <pattern id="hatStripe" patternUnits="userSpaceOnUse" width="8" height="8" patternTransform="rotate(45)">
+      <rect width="4" height="8" fill="white" opacity="0.5"/>
+    </pattern>
+  </defs>
+  <ellipse cx="80" cy="62" rx="26" ry="7" fill="#4a88c5"/>
+  <circle cx="80" cy="5" r="5" fill="#f4d03f"/>
+  <!-- Hat string -->
+  <path d="M55 62 Q40 75 44 85" stroke="#5b9bd5" stroke-width="1.5" fill="none"/>
+  <!-- Body -->
+  <ellipse cx="80" cy="168" rx="48" ry="42" fill="#e8a055"/>
+  <path d="M60 143 Q65 158 62 178" stroke="#c47a2a" stroke-width="1.5" fill="none" opacity="0.6"/>
+  <path d="M80 141 Q82 161 80 181" stroke="#c47a2a" stroke-width="1.5" fill="none" opacity="0.6"/>
+  <path d="M100 143 Q95 158 98 178" stroke="#c47a2a" stroke-width="1.5" fill="none" opacity="0.6"/>
+  <ellipse cx="80" cy="171" rx="28" ry="28" fill="#f5c98a" opacity="0.7"/>
+  <!-- Tail -->
+  <path d="M128 183 Q155 168 148 148 Q142 131 130 141" stroke="#e8a055" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <!-- Head -->
+  <ellipse cx="80" cy="100" rx="46" ry="44" fill="#e8a055"/>
+  <!-- Ears (slightly drooped for sad look) -->
+  <polygon points="36,72 24,36 56,60" fill="#e8a055"/>
+  <polygon points="40,70 30,42 54,58" fill="#f0a0a0" opacity="0.8"/>
+  <polygon points="124,72 136,36 104,60" fill="#e8a055"/>
+  <polygon points="120,70 130,42 106,58" fill="#f0a0a0" opacity="0.8"/>
+  <!-- Forehead stripes -->
+  <path d="M68 68 Q72 60 76 68" stroke="#c47a2a" stroke-width="1.5" fill="none" opacity="0.7"/>
+  <path d="M84 68 Q88 60 92 68" stroke="#c47a2a" stroke-width="1.5" fill="none" opacity="0.7"/>
+  <!-- Sad eyes - angled inward at top -->
+  <ellipse cx="62" cy="97" rx="14" ry="15" fill="#1a1a1a"/>
+  <ellipse cx="98" cy="97" rx="14" ry="15" fill="#1a1a1a"/>
+  <ellipse cx="62" cy="97" rx="10" ry="12" fill="#4a7c3f"/>
+  <ellipse cx="98" cy="97" rx="10" ry="12" fill="#4a7c3f"/>
+  <!-- Sad pupil shape -->
+  <ellipse cx="62" cy="98" rx="5" ry="10" fill="#111"/>
+  <ellipse cx="98" cy="98" rx="5" ry="10" fill="#111"/>
+  <!-- Eye shine -->
+  <circle cx="66" cy="92" r="3.5" fill="white" opacity="0.9"/>
+  <circle cx="102" cy="92" r="3.5" fill="white" opacity="0.9"/>
+  <!-- Tears -->
+  <path d="M56 108 Q54 116 56 122" stroke="#a8d4f5" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <ellipse cx="56" cy="123" rx="3" ry="4" fill="#a8d4f5" opacity="0.8"/>
+  <path d="M104 108 Q106 116 104 122" stroke="#a8d4f5" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <ellipse cx="104" cy="123" rx="3" ry="4" fill="#a8d4f5" opacity="0.8"/>
+  <!-- Blush -->
+  <ellipse cx="44" cy="108" rx="10" ry="6" fill="#f4a0a0" opacity="0.5"/>
+  <ellipse cx="116" cy="108" rx="10" ry="6" fill="#f4a0a0" opacity="0.5"/>
+  <!-- Nose -->
+  <path d="M76 113 Q80 117 84 113 Q80 109 76 113Z" fill="#e07070"/>
+  <!-- Sad mouth -->
+  <path d="M72 120 Q80 116 88 120" stroke="#c47a2a" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <!-- Whiskers -->
+  <line x1="28" y1="109" x2="66" y2="112" stroke="#888" stroke-width="1" opacity="0.7"/>
+  <line x1="26" y1="115" x2="66" y2="115" stroke="#888" stroke-width="1" opacity="0.7"/>
+  <line x1="28" y1="121" x2="66" y2="118" stroke="#888" stroke-width="1" opacity="0.7"/>
+  <line x1="132" y1="109" x2="94" y2="112" stroke="#888" stroke-width="1" opacity="0.7"/>
+  <line x1="134" y1="115" x2="94" y2="115" stroke="#888" stroke-width="1" opacity="0.7"/>
+  <line x1="132" y1="121" x2="94" y2="118" stroke="#888" stroke-width="1" opacity="0.7"/>
+  <!-- Paws -->
+  <ellipse cx="55" cy="205" rx="18" ry="10" fill="#e8a055"/>
+  <ellipse cx="105" cy="205" rx="18" ry="10" fill="#e8a055"/>
+  <ellipse cx="48" cy="206" rx="6" ry="5" fill="#f5c98a"/>
+  <ellipse cx="58" cy="208" rx="6" ry="5" fill="#f5c98a"/>
+  <ellipse cx="68" cy="206" rx="6" ry="5" fill="#f5c98a"/>
+  <ellipse cx="98" cy="206" rx="6" ry="5" fill="#f5c98a"/>
+  <ellipse cx="108" cy="208" rx="6" ry="5" fill="#f5c98a"/>
+  <ellipse cx="118" cy="206" rx="6" ry="5" fill="#f5c98a"/>
+</svg>
